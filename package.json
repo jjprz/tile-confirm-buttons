@@ -1,0 +1,13 @@
+{
+  "name": "tile-confirm-buttons",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "build": "esbuild src/tile-confirm-buttons.ts --bundle --minify --charset=utf8 --format=esm --target=es2020 --define:__VERSION__=\\\"$npm_package_version\\\" --outfile=dist/tile-confirm-buttons.js",
+    "test": "npm run build && node --test test/"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.0",
+    "typescript": "^5.0.0"
+  }
+}
